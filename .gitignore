@@ -1,0 +1,22 @@
+# Godot 4
+.godot/
+.nomedia
+*.translation
+
+# Exportação
+export_presets.cfg
+export_credentials.cfg
+build/
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Android (template de build gradle gerado pelo editor)
+android/
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
