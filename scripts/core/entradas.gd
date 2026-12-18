@@ -4,7 +4,7 @@ extends Node
 ## o resto do jogo só lê daqui e nunca fala direto com o hardware.
 
 ## Disparado uma vez por pressionamento: atirar, interagir, trocar_arma,
-## mapa, oficina, bombear, pescar, astro, usar_item.
+## mapa, oficina, bombear, pescar, astro, reparar, vela, usar.
 signal acao(nome: StringName)
 
 var leme_toque: float = 0.0          # -1 (bombordo) .. 1 (boreste)
@@ -24,6 +24,8 @@ const TECLAS_ACAO := {
 	KEY_F: &"pescar",
 	KEY_N: &"astro",
 	KEY_R: &"reparar",
+	KEY_V: &"vela",
+	KEY_G: &"usar",
 }
 
 

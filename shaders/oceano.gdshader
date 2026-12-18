@@ -99,7 +99,8 @@ void fragment() {
 	// A água absorve o vermelho primeiro, depois o verde, e por último o azul.
 	fundo *= exp(-max(prof, 0.0) * vec3(0.55, 0.16, 0.09) * absorcao * 4.0);
 
-	float opaco = 1.0 - exp(-prof * absorcao * 1.6);
+	// Coeficiente baixo: formas escuras (monstros) continuam visíveis a vários metros.
+	float opaco = 1.0 - exp(-prof * absorcao * 0.55);
 	opaco = clamp(opaco, 0.0, 1.0);
 
 	// --- Cor da água ---

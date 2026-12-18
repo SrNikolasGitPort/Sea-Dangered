@@ -202,3 +202,16 @@ func _pesca(delta: float) -> void:
 		susto(8.0)
 		EventBus.mensagem.emit("Algo ENORME puxou a linha e a cortou. A água ficou quieta demais.", 4.0)
 		get_tree().call_group("diretor", "provocar_ataque")
+
+
+func reiniciar() -> void:
+	fome = 100.0
+	sede = 100.0
+	energia = 100.0
+	saude = 100.0
+	sanidade = 100.0
+	frio = 0.0
+	medo = 0.0
+	presenca_monstro = 0.0
+	_morto = false
+	_pesca_restante = 0.0

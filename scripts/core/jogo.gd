@@ -67,3 +67,11 @@ func _encerrar(motivo: String) -> void:
 		return
 	estado = Estado.FIM
 	motivo_fim = motivo
+
+
+## Zera tudo para uma nova partida.
+func reiniciar() -> void:
+	estado = Estado.JOGANDO
+	tempo_de_jogo = 0.0
+	motivo_fim = ""
+	melhorias.clear()

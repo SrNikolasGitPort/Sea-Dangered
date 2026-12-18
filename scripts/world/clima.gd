@@ -187,3 +187,14 @@ func hora_formatada() -> String:
 	var h := int(hora)
 	var m := int((hora - h) * 60.0)
 	return "%02d:%02d" % [h, m]
+
+
+func reiniciar() -> void:
+	hora = 7.0
+	tempestade = 0.0
+	nevoa = 0.0
+	chuva = 0.0
+	estado_mar = 0.25
+	vento_vel = 6.0
+	_sobreposicoes.clear()
+	_tempo_clima = 0.0
